@@ -1,0 +1,2 @@
+LAN Battery Monitor V1.0 source starter.
+This ZIP has not been compiled against a live Android SDK in this environment. Run the included GitHub Actions workflow to perform the first CI build.
